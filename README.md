@@ -59,8 +59,8 @@ fun_fact: "Hello Wolrd"
 ## 🌟 Featured Projects
 
 <div align="center">
-  <a href="[https://new-portfolio-2026-jaosou.netlify.app/#home](https://new-portfolio-2026-jaosou.netlify.app/)" target="_blank">
-    <img src="https://api.screenshotmachine.com/?url=https://new-portfolio-2026-jaosou.netlify.app&dimension=1280x800&format=png&scale=100" 
+  <a href="https://new-portfolio-2026-jaosou.netlify.app/#home">
+    <img src="https://raw.githubusercontent.com/aticha-meet/aticha-meet/main/portfolio-preview.png" 
          alt="My Portfolio" width="80%"/>
   </a>
 </div>
