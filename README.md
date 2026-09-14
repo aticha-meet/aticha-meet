@@ -14,17 +14,17 @@
 
 ```yaml
 name: Aticha "Meet" Metunyakron
-role: Student / Full-stack-curious Developer
+role: Student / Full-stack-curious Developer / DevOps
 location: Thailand 🇹🇭
-currently_learning: [Next.js, TypeScript, Computer Vision]
+currently_learning: [Next.js, TypeScript, Computer Vision, Express.js, Docker]
 currently_building: edu-flow-app 🚀
-fun_fact: "90% ของโปรเจกต์เรียนรู้จาก YouTube แล้วใส่สไตล์ตัวเองลงไป"
+fun_fact: "Hello Wolrd"
 ```
 
 - 🔭 กำลังลุยโปรเจกต์เกี่ยวกับ **Web Dev** และ **Computer Vision / AI**
 - 🤖 ชอบเล่นของแปลกๆ อย่าง Arduino, ESP8266, หุ่นยนต์เดินตามเส้น
 - 🌱 กำลังเรียนรู้ Next.js + TypeScript แบบเน้นๆ
-- 💬 ถามอะไรมาได้ ถ้าไม่รู้จะไปหาคำตอบให้ (หรือถามพี่ ChatGPT... เอ๊ย Claude 😆)
+- 💬 ถามอะไรมาได้ ถ้าไม่รู้จะไปหาคำตอบให้
 - ⚡ Fun fact: เขียนโค้ดกลางดึกเก่งกว่าตอนกลางวัน
 
 <br/>
