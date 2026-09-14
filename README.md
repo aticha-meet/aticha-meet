@@ -59,21 +59,10 @@ fun_fact: "Hello Wolrd"
 ## 🌟 Featured Projects
 
 <div align="center">
-
-<a href="https://github.com/aticha-meet/edu-flow-app">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aticha-meet&repo=edu-flow-app&theme=radical&hide_border=true" width="46%"/>
-</a>
-<a href="https://github.com/aticha-meet/my-web-portfolio">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aticha-meet&repo=my-web-portfolio&theme=radical&hide_border=true" width="46%"/>
-</a>
-
-<a href="https://github.com/aticha-meet/Driver-Drowsiness-Detection">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aticha-meet&repo=Driver-Drowsiness-Detection&theme=radical&hide_border=true" width="46%"/>
-</a>
-<a href="https://github.com/aticha-meet/MiniPro-GpsTraker-XYZ">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=aticha-meet&repo=MiniPro-GpsTraker-XYZ&theme=radical&hide_border=true" width="46%"/>
-</a>
-
+  <a href="https://new-portfolio-2026-jaosou.netlify.app/#home" target="_blank">
+    <img src="https://api.screenshotmachine.com/?url=https://new-portfolio-2026-jaosou.netlify.app&dimension=1280x800&format=png&scale=100" 
+         alt="My Portfolio" width="80%"/>
+  </a>
 </div>
 
 > 💡 **MiniPro-GpsTraker-XYZ** — ไม้เท้า GPS แจ้งเตือนเมื่อล้ม ต่อกับ Telegram Bot ผ่าน ESP8266 + GY-521 sensor
