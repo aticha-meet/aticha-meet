@@ -60,7 +60,7 @@ fun_fact: "Hello Wolrd"
 
 <div align="center">
   <a href="https://new-portfolio-2026-jaosou.netlify.app/#home">
-    <img src="https://raw.githubusercontent.com/aticha-meet/aticha-meet/main/portfolio-preview.png" 
+    <img src="https://raw.githubusercontent.com/aticha-meet/aticha-meet/main/portfolio-web-2026.png" 
          alt="My Portfolio" width="80%"/>
   </a>
 </div>
