@@ -1,109 +1,98 @@
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi%20There!%20I'm%20Meet%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Welcome%20to%20my%20chaotic%20but%20lovable%20codebase&descAlignY=55&descSize=18" width="100%"/>
-
-<br/>
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&duration=3000&pause=800&color=F75590&center=true&vCenter=true&width=650&lines=Computer+Vision+%2B+Robotics+%F0%9F%A4%96;Web+Developer+%F0%9F%8C%90;Forever+Learning%2C+Forever+Debugging+%F0%9F%90%9B;Turning+coffee+%E2%98%95+into+code+%F0%9F%92%BB)](https://git.io/typing-svg)
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B4332,55:2D6A4F,100:E9C46A&height=200&section=header&text=Aticha%20%22Meet%22%20Metunyakron&fontSize=34&fontColor=FFF8E7&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20Workflow%20Automation%20%E2%80%A2%20IoT%20Builder&descSize=16&descAlignY=60" width="100%" />
 </div>
 
-<br/>
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Available%20for%20Freelance-2D6A4F?style=for-the-badge&logo=leaf&logoColor=E9C46A" />
+  <img src="https://img.shields.io/badge/Location-Thailand-E9C46A?style=for-the-badge&logoColor=1B4332" />
+  <img src="https://img.shields.io/badge/Focus-Web%20%7C%20Automation%20%7C%20IoT-F4A261?style=for-the-badge&logoColor=1B4332" />
+</p>
 
-## 🧃 About Me
+---
 
-```yaml
-name: Aticha "Meet" Metunyakron
-role: Student / Full-stack-curious Developer / DevOps
-location: Thailand 🇹🇭
-currently_learning: [Next.js, TypeScript, Computer Vision, Express.js, Docker]
-currently_building: edu-flow-app 🚀
-fun_fact: "Hello Wolrd"
-```
+### 🌿 About Me — สวัสดีครับ ผม "มีท" (Aticha)
 
-- 🔭 กำลังลุยโปรเจกต์เกี่ยวกับ **Web Dev** และ **Computer Vision / AI**
-- 🤖 ชอบเล่นของแปลกๆ อย่าง Arduino, ESP8266, หุ่นยนต์เดินตามเส้น
-- 🌱 กำลังเรียนรู้ Next.js + TypeScript แบบเน้นๆ
-- 💬 ถามอะไรมาได้ ถ้าไม่รู้จะไปหาคำตอบให้
-- ⚡ Fun fact: เขียนโค้ดกลางดึกเก่งกว่าตอนกลางวัน
+นักศึกษาครุศาสตร์ไฟฟ้า **มจธ. (KMUTT)** ที่หลงใหลการสร้างระบบที่แก้ปัญหาได้จริง ทั้งฝั่ง **ซอฟต์แวร์ (Full-Stack Web & Automation)** และ **ฮาร์ดแวร์ (IoT & Embedded Systems)** ปัจจุบันกำลังฝึกสอนควบคู่กับการรับพัฒนาโปรเจกต์อิสระ
 
-<br/>
+แนวทางการทำงานของผมคือ **"เขียนโค้ดให้คนอื่นใช้งานต่อได้ง่าย ดูแลรักษาง่าย และแก้ปัญหาหน้างานได้จริง"** ไม่ว่าจะเป็นระบบจัดการข้อมูลหลังบ้าน ระบบอัตโนมัติช่วยลดงานซ้ำซ้อน หรืออุปกรณ์ IoT ที่เชื่อมโลกจริงเข้ากับระบบแจ้งเตือนออนไลน์
 
-## 🛠️ Tech Stack
+- 🌱 **Full-Stack Web:** พัฒนาระบบเว็บแอปพลิเคชันและระบบหลังบ้าน (CMS / Dashboard) ด้วย TypeScript, Next.js, Node.js, Express และฐานข้อมูล PostgreSQL / MySQL
+- ☀️ **Automation & Google Workspace:** สร้างระบบจัดการเอกสาร สรุปยอด และแจ้งเตือนอัตโนมัติผ่าน Google Apps Script & Google Sheets
+- 🍂 **IoT & Computer Vision:** พัฒนาต้นแบบอุปกรณ์อัจฉริยะบน ESP32 / ESP8266 / Arduino รวมถึงระบบตรวจจับภาพด้วย Python และ Computer Vision
+- 🛠️ **DevOps & Workflow:** ใช้งาน Docker, Linux, และวางระบบ CI/CD ด้วย GitHub Actions เพื่อให้งาน Deploy อัตโนมัติและเสถียร
+
+---
+
+### 🏕️ Tech Stack & Tools
+
+**Frontend & Backend**
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-2D6A4F?style=flat-square&logo=typescript&logoColor=E9C46A" />
+  <img src="https://img.shields.io/badge/JavaScript-40916C?style=flat-square&logo=javascript&logoColor=FFF8E7" />
+  <img src="https://img.shields.io/badge/Next.js-1B4332?style=flat-square&logo=nextdotjs&logoColor=E9C46A" />
+  <img src="https://img.shields.io/badge/React-2D6A4F?style=flat-square&logo=react&logoColor=E9C46A" />
+  <img src="https://img.shields.io/badge/Node.js-40916C?style=flat-square&logo=nodedotjs&logoColor=FFF8E7" />
+  <img src="https://img.shields.io/badge/Express.js-1B4332?style=flat-square&logo=express&logoColor=F4A261" />
+  <img src="https://img.shields.io/badge/PHP-52B788?style=flat-square&logo=php&logoColor=1B4332" />
+  <img src="https://img.shields.io/badge/Python-E9C46A?style=flat-square&logo=python&logoColor=1B4332" />
+</p>
+
+**Database, Automation & Infrastructure**
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-2D6A4F?style=flat-square&logo=postgresql&logoColor=E9C46A" />
+  <img src="https://img.shields.io/badge/MySQL-40916C?style=flat-square&logo=mysql&logoColor=FFF8E7" />
+  <img src="https://img.shields.io/badge/Prisma-1B4332?style=flat-square&logo=prisma&logoColor=F4A261" />
+  <img src="https://img.shields.io/badge/Docker-2D6A4F?style=flat-square&logo=docker&logoColor=E9C46A" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-F4A261?style=flat-square&logo=githubactions&logoColor=1B4332" />
+  <img src="https://img.shields.io/badge/Google%20Apps%20Script-E9C46A?style=flat-square&logo=google&logoColor=1B4332" />
+  <img src="https://img.shields.io/badge/Linux-52B788?style=flat-square&logo=linux&logoColor=1B4332" />
+</p>
+
+**IoT & Hardware**
+<p>
+  <img src="https://img.shields.io/badge/ESP32%20%2F%20ESP8266-E76F51?style=flat-square&logo=espressif&logoColor=FFF8E7" />
+  <img src="https://img.shields.io/badge/Arduino-2D6A4F?style=flat-square&logo=arduino&logoColor=E9C46A" />
+  <img src="https://img.shields.io/badge/OpenCV-F4A261?style=flat-square&logo=opencv&logoColor=1B4332" />
+</p>
+
+---
+
+### 🌲 Featured Projects
+
+#### 1. `adapter-cms` — Full-Stack Content Management System
+> โปรเจกต์ช่วงฝึกงานที่ออกแบบและพัฒนาเต็มระบบด้วยตัวเอง (ตั้งแต่ Backend, Frontend จนถึงการ Deploy)
+- **สิ่งที่ทำ:** ระบบจัดการเนื้อหาหลังบ้านแบบครบวงจร รองรับการยืนยันตัวตนผ่าน **Google SSO (OAuth2)**
+- **เทคโนโลยี:** Nx Monorepo, Next.js, Express, Node.js และวางระบบ CI/CD Deploy อัตโนมัติลง Windows Server VM ผ่าน GitHub Actions (Self-hosted Runner)
+
+#### 2. `edu-flow-app` *(กำลังพัฒนา 🚀)*
+> เว็บแอปพลิเคชันสายการศึกษาและบริหารจัดการงานสอน
+- **เทคโนโลยี:** Next.js, TypeScript *(อัปเดตรายละเอียดฟีเจอร์และภาพหน้าจอเพิ่มเติมเร็วๆ นี้)*
+
+#### 3. `MiniPro-GpsTraker-XYZ` — Smart Cane with Fall Detection
+> ไม้เท้าอัจฉริยะช่วยแจ้งเตือนอุบัติเหตุสำหรับผู้สูงอายุแบบเรียลไทม์
+- **สิ่งที่ทำ:** ตรวจจับการล้มและพิกัดตำแหน่ง แล้วส่งแจ้งเตือนเข้า **Telegram Bot** ทันทีเมื่อเกิดเหตุฉุกเฉิน
+- **เทคโนโลยี:** ESP8266, เซนเซอร์วัดความเอียง/ความเร่ง GY-521, GPS Module และ Telegram API
+
+#### 4. `Driver-Drowsiness-Detection` — AI Safety System
+> ระบบตรวจจับอาการง่วงนอนของผู้ขับขี่ด้วย Computer Vision
+- **สิ่งที่ทำ:** วิเคราะห์ใบหน้าและดวงตาแบบเรียลไทม์เพื่อแจ้งเตือนก่อนเกิดอุบัติเหตุจากอาการหลับใน
+- **เทคโนโลยี:** Python, Computer Vision
+
+---
+
+### ☀️ GitHub Stats
 
 <div align="center">
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/-C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Go](https://img.shields.io/badge/-Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-
-![React](https://img.shields.io/badge/-React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![OpenCV](https://img.shields.io/badge/-OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
-![Vercel](https://img.shields.io/badge/-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=aticha-meet&show_icons=true&bg_color=1B4332&title_color=E9C46A&text_color=D8F3DC&icon_color=F4A261&border_color=40916C" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aticha-meet&layout=compact&bg_color=1B4332&title_color=E9C46A&text_color=D8F3DC&border_color=40916C" />
 </div>
 
-<br/>
+---
 
-## 🌟 Featured Projects
+### 📫 Let's Connect — สนใจร่วมงานหรือปรึกษาโปรเจกต์
 
-<div align="center">
-  <a href="https://new-portfolio-2026-jaosou.netlify.app/#home">
-    <img src="https://raw.githubusercontent.com/aticha-meet/aticha-meet/main/portfolio-web-2026.png" 
-         alt="My Portfolio" width="80%"/>
-  </a>
-</div>
+เปิดรับงานฟรีแลนซ์ด้าน **ทำเว็บ / ระบบหลังบ้าน / Google Sheets Automation / โปรเจกต์ IoT** รวมถึงงานสอนพิเศษเขียนโปรแกรมครับ ทักมาพูดคุยสโคปงานก่อนได้เสมอ
 
-
-
-> 💡 **MiniPro-GpsTraker-XYZ** — ไม้เท้า GPS แจ้งเตือนเมื่อล้ม ต่อกับ Telegram Bot ผ่าน ESP8266 + GY-521 sensor
-> 🚗 **Driver-Drowsiness-Detection** — ตรวจจับความง่วงของคนขับด้วย Computer Vision
-
-<br/>
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=aticha-meet&show_icons=true&theme=radical&hide_border=true&count_private=true" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=aticha-meet&theme=radical&hide_border=true" width="48%"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aticha-meet&layout=compact&theme=radical&hide_border=true" width="48%"/>
-
-</div>
-
-<br/>
-
-## 📫 Let's Connect
-
-<div align="center">
-
-[![Facebook](https://img.shields.io/badge/-Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/aticha.metunyakron/)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aticha-meet)
-
-</div>
-
-<br/>
-
-<div align="center">
-
-![Profile Views](https://komarev.com/ghpvc/?username=aticha-meet&color=ff69b4&style=for-the-badge&label=PROFILE+VIEWS)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
-
-**"Code today, debug forever" 🐛✨**
-
-</div>
+- 📧 **Email:** `[ใส่อีเมลที่ต้องการให้ติดต่อ]`
+- 💬 **LINE:** `[ใส่ LINE ID หรือลิงก์]`
+- 💼 **Fastwork:** `[ใส่ลิงก์โปรไฟล์ Fastwork เมื่อเปิดร้านแล้ว]`
